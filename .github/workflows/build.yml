@@ -1,9 +1,5 @@
 name: APK
-on:
-  workflow_dispatch:
-  push:
-    paths:
-      - 'src/main/java/**'
+on: [push, workflow_dispatch]
 permissions:
   contents: write
 jobs:
